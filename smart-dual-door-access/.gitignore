@@ -1,0 +1,31 @@
+# ── Secrets / credentials ──────────────────────────────────────────────────
+.env
+backend/.env
+serviceAccountKey.json
+backend/serviceAccountKey.json
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ── Node / Expo ────────────────────────────────────────────────────────────
+node_modules/
+mobile-app/node_modules/
+.expo/
+mobile-app/.expo/
+*.tgz
+
+# ── Scanner config (copy from config.example.json, never commit) ───────────
+python-qr-scanner/config.json
+
+# ── OS / editor ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+*.log

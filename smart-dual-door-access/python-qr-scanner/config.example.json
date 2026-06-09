@@ -1,0 +1,7 @@
+{
+  "esp32_base_url":        "http://192.168.1.55",
+  "backend_base_url":      "http://192.168.1.20:8000",
+  "scan_cooldown_seconds": 3.0,
+  "fetch_interval_seconds": 0.5,
+  "http_timeout_seconds":  5.0
+}
